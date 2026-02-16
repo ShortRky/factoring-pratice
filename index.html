@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jujutsu Kaisen: Cursed Factoring Academy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <div id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <h2>Game Modes</h2>
+        </div>
+        <div class="sidebar-modes">
+            <button id="mode-challenge" class="mode-btn active">
+                <span class="mode-icon">⚔️</span>
+                <span class="mode-name">Challenge</span>
+                <span class="mode-desc">10 Problems</span>
+            </button>
+            <button id="mode-infinite" class="mode-btn">
+                <span class="mode-icon">∞</span>
+                <span class="mode-name">Infinite</span>
+                <span class="mode-desc">Unlimited</span>
+            </button>
+        </div>
+        <div class="sidebar-stats">
+            <div class="stat-box">
+                <span class="stat-label">Total Score</span>
+                <span id="total-score" class="stat-value">0</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">Best Streak</span>
+                <span id="best-streak" class="stat-value">0</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toggle Sidebar Button -->
+    <button id="toggle-sidebar" class="toggle-sidebar">
+        <span class="toggle-icon">☰</span>
+    </button>
+
+    <!-- Particle Effects Container -->
+    <div id="particles-container"></div>
+    
+    <!-- Domain Expansion Overlay -->
+    <div id="domain-overlay"></div>
+    
+    <!-- Success/Failure Overlay -->
+    <div id="feedback-overlay" class="feedback-overlay hidden">
+        <div id="feedback-text"></div>
+    </div>
+
+    <!-- Landing Page -->
+    <div id="landing-page" class="page">
+        <div class="domain-void">
+            <div class="cursed-spirit spirit-1"></div>
+            <div class="cursed-spirit spirit-2"></div>
+            <div class="cursed-spirit spirit-3"></div>
+        </div>
+        <div class="landing-content">
+            <h1 class="title">Jujutsu Kaisen</h1>
+            <h2 class="subtitle">Cursed Factoring Academy</h2>
+            <p class="lore">Harness your cursed energy to factor polynomials and defeat the math curses!</p>
+            <button id="start-button" class="glow-button">
+                <span class="button-text">Start Practice</span>
+                <span class="cursed-aura"></span>
+            </button>
+            <div class="character-silhouette">
+                <div class="sukuna-mark"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Practice Page -->
+    <div id="practice-page" class="page hidden">
+        <div class="background-effects">
+            <div class="infinity-symbol"></div>
+            <div class="shikigami-pattern"></div>
+        </div>
+        
+        <div class="battle-header">
+            <div class="battle-title">⚔️ Defeat this Cursed Polynomial! ⚔️</div>
+            <div id="mode-indicator">Mode: Challenge (0/10)</div>
+        </div>
+        
+        <div id="problem-container">
+            <div class="problem-box">
+                <span class="problem-label">Factor:</span>
+                <span id="problem" class="problem-text">x² + 7x + 12</span>
+            </div>
+            
+            <div class="input-container">
+                <input type="text" id="answer" class="answer-input" placeholder="(x+3)(x+4)" autocomplete="off">
+                <button id="submit-button" class="submit-btn">Cast Answer</button>
+            </div>
+        </div>
+        
+        <div id="feedback" class="feedback-message"></div>
+        
+        <div id="character-quote" class="character-quote hidden"></div>
+        
+        <div id="score-container">
+            <div id="score">Cursed Points: 0</div>
+            <div id="streak" class="hidden">🔥 Streak: 0</div>
+        </div>
+        
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div id="progress-bar" class="progress-bar"></div>
+        </div>
+    </div>
+
+    <!-- Summary Page -->
+    <div id="summary-page" class="page hidden">
+        <div class="summary-content">
+            <h1 class="summary-title">Session Complete!</h1>
+            <div class="score-display">
+                <div id="final-score">0</div>
+                <div class="score-label">Cursed Points</div>
+            </div>
+            <div id="summary-message" class="summary-message"></div>
+            <div class="summary-buttons">
+                <button id="retry-button" class="glow-button">Retry Challenge</button>
+                <button id="infinite-button" class="glow-button alternate">Infinite Mode</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Infinite Mode Page -->
+    <div id="infinite-page" class="page hidden">
+        <div class="infinite-header">
+            <div class="infinite-title">∞ Infinite Mode ∞</div>
+            <div id="infinite-score">Points: 0</div>
+        </div>
+        
+        <div class="battle-header">
+            <div class="battle-title">⚔️ Keep Factoring! ⚔️</div>
+        </div>
+        
+        <div id="infinite-problem-container">
+            <div class="problem-box">
+                <span class="problem-label">Factor:</span>
+                <span id="infinite-problem" class="problem-text">x² + 7x + 12</span>
+            </div>
+            
+            <div class="input-container">
+                <input type="text" id="infinite-answer" class="answer-input" placeholder="(x+3)(x+4)" autocomplete="off">
+                <button id="infinite-submit" class="submit-btn">Cast Answer</button>
+            </div>
+        </div>
+        
+        <div id="infinite-feedback" class="feedback-message"></div>
+        <div id="infinite-quote" class="character-quote hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="animations.js"></script>
+</body>
+</html>

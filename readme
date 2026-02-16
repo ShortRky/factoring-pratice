@@ -1,0 +1,82 @@
+# 🌟 Jujutsu Kaisen: Cursed Factoring Academy 🌟
+
+Welcome to the **Cursed Factoring Academy**, where math meets the supernatural! This interactive web application combines the thrill of Jujutsu Kaisen with the challenge of factoring quadratic equations. Are you ready to harness your cursed energy and defeat the math curses? Let's dive in! 🌀
+
+---
+
+## 🎮 **Features**
+
+### 🏠 **Landing Page**
+- **Immersive Design**: Enter the cursed domain with swirling gradients, floating cursed spirits, and Sukuna's ominous silhouette.
+- **Interactive Start**: A glowing "Start Practice" button invites you to begin your journey.
+- **Lore**: "Harness your cursed energy to factor polynomials and defeat the math curses!"
+
+### ⚔️ **Practice Page**
+- **Dynamic Problem Generation**: Solve factoring problems like `x² + 7x + 12`.
+- **Game Modes**:
+  - **Challenge Mode**: Solve 10 problems to complete the session.
+  - **Infinite Mode**: Keep practicing until you're satisfied.
+- **Feedback Animations**:
+  - **Correct**: "Domain Expansion: Infinite Void!" with green particle explosions.
+  - **Incorrect**: "Cursed Backlash!" with red screen shakes.
+- **Progress Tracking**: Watch your score and streak grow as you master the cursed arts.
+
+### 🏆 **Summary Page**
+- **Session Results**: See your final score and a personalized message based on your performance.
+- **Retry Options**: Jump back into Challenge Mode or switch to Infinite Mode.
+
+### 🎨 **Jujutsu Kaisen Theme**
+- **Visuals**: Inspired by the anime's cursed energy, domain expansions, and iconic characters.
+- **Quotes**: Unlock character quotes like "You're pretty strong!" and "Focus your cursed energy!"
+- **Animations**: Smooth transitions, glowing buttons, and cursed particle effects.
+
+---
+
+## 🛠️ **How It Works**
+
+### **Tech Stack**
+- **HTML**: Semantic structure for accessibility and simplicity.
+- **CSS**: Custom animations, gradients, and responsive design.
+- **JavaScript**: Dynamic problem generation, user input validation, and interactive animations.
+
+### **Core Logic**
+1. **Problem Generation**: Randomly selects quadratic equations from a predefined database.
+2. **Answer Validation**: Checks user input for correct factored forms, ignoring spaces and parentheses variations.
+3. **Feedback**: Provides instant visual and textual feedback for correct and incorrect answers.
+4. **Game Modes**:
+   - **Challenge Mode**: Tracks progress through 10 problems.
+   - **Infinite Mode**: Allows unlimited practice.
+
+---
+
+## 🎉 **Highlights**
+
+- **Responsive Design**: Works seamlessly on desktop and mobile.
+- **Optimized Animations**: GPU-accelerated for smooth performance.
+- **Lightweight**: Entire project is under 500KB.
+
+---
+
+## 🤝 **Contributing**
+
+We welcome contributions! Feel free to fork the repository and submit a pull request. For major changes, please open an issue first to discuss what you'd like to change.
+
+---
+
+## 📜 **License**
+
+This project is licensed under the MIT License. See the `LICENSE` file for details.
+
+---
+
+## 💬 **Acknowledgments**
+
+- Inspired by the incredible world of **Jujutsu Kaisen**.
+- Special thanks to all the developers who keep the web fun and interactive!
+- I do not own the content of Jujutsu Kaisen, i just used it to make learning more engaging
+
+---
+
+## 🎭 **Join the Fight!**
+
+Unleash your cursed energy and become a master of factoring! Whether you're a math enthusiast or a Jujutsu Kaisen fan, this is your chance to shine. **Start practicing now!** ✨

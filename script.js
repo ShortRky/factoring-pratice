@@ -142,6 +142,85 @@ document.addEventListener('DOMContentLoaded', () => {
         { question: '6x² + 5x - 4', answer: '(3x+4)(2x-1)', factors: [6, -3, 8, -4], sum: 5, a: 6 },
         { question: '6x² - 5x - 4', answer: '(3x-4)(2x+1)', factors: [6, 3, -8, -4], sum: -5, a: 6 },
         { question: '6x² + 11x + 3', answer: '(3x+1)(2x+3)', factors: [6, 3, 2, 3], sum: 11, a: 6 },
+        
+        // ========================================
+        // Expert Level Problems
+        // ========================================
+        
+        // Perfect Square Trinomials (a=1)
+        { question: 'x² + 6x + 9', answer: '(x+3)(x+3)', factors: [3, 3], sum: 6, a: 1 },
+        { question: 'x² + 8x + 16', answer: '(x+4)(x+4)', factors: [4, 4], sum: 8, a: 1 },
+        { question: 'x² + 10x + 25', answer: '(x+5)(x+5)', factors: [5, 5], sum: 10, a: 1 },
+        { question: 'x² + 12x + 36', answer: '(x+6)(x+6)', factors: [6, 6], sum: 12, a: 1 },
+        { question: 'x² - 6x + 9', answer: '(x-3)(x-3)', factors: [-3, -3], sum: -6, a: 1 },
+        { question: 'x² - 8x + 16', answer: '(x-4)(x-4)', factors: [-4, -4], sum: -8, a: 1 },
+        { question: 'x² - 10x + 25', answer: '(x-5)(x-5)', factors: [-5, -5], sum: -10, a: 1 },
+        
+        // Perfect Square Trinomials (a>1)
+        { question: '4x² + 12x + 9', answer: '(2x+3)(2x+3)', factors: [4, 6, 6, 9], sum: 12, a: 4 },
+        { question: '4x² - 20x + 25', answer: '(2x-5)(2x-5)', factors: [4, -10, -10, 25], sum: -20, a: 4 },
+        { question: '9x² + 12x + 4', answer: '(3x+2)(3x+2)', factors: [9, 6, 6, 4], sum: 12, a: 9 },
+        { question: '9x² - 30x + 25', answer: '(3x-5)(3x-5)', factors: [9, -15, -15, 25], sum: -30, a: 9 },
+        { question: '16x² + 8x + 1', answer: '(4x+1)(4x+1)', factors: [16, 4, 4, 1], sum: 8, a: 16 },
+        { question: '16x² - 24x + 9', answer: '(4x-3)(4x-3)', factors: [16, -12, -12, 9], sum: -24, a: 16 },
+        { question: '25x² + 20x + 4', answer: '(5x+2)(5x+2)', factors: [25, 10, 10, 4], sum: 20, a: 25 },
+        { question: '25x² - 30x + 9', answer: '(5x-3)(5x-3)', factors: [25, -15, -15, 9], sum: -30, a: 25 },
+        
+        // Higher Coefficients (a=7, 8, 9, 10, 12)
+        { question: '7x² + 13x + 6', answer: '(7x+6)(x+1)', factors: [7, 6, 1, 1], sum: 13, a: 7 },
+        { question: '7x² - 13x + 6', answer: '(7x-6)(x-1)', factors: [7, -6, -1, -1], sum: -13, a: 7 },
+        { question: '8x² + 14x + 3', answer: '(4x+1)(2x+3)', factors: [8, 12, 2, 3], sum: 14, a: 8 },
+        { question: '8x² - 18x + 9', answer: '(4x-3)(2x-3)', factors: [8, -12, -6, -9], sum: -18, a: 8 },
+        { question: '9x² + 15x + 4', answer: '(3x+1)(3x+4)', factors: [9, 3, 3, 4], sum: 15, a: 9 },
+        { question: '9x² - 21x + 10', answer: '(3x-2)(3x-5)', factors: [9, -6, -9, -10], sum: -21, a: 9 },
+        { question: '10x² + 17x + 3', answer: '(5x+1)(2x+3)', factors: [10, 15, 2, 3], sum: 17, a: 10 },
+        { question: '10x² - 13x - 3', answer: '(5x+1)(2x-3)', factors: [10, -15, 2, -3], sum: -13, a: 10 },
+        { question: '12x² + 5x - 2', answer: '(4x-1)(3x+2)', factors: [12, -8, 6, 2], sum: 5, a: 12 },
+        { question: '12x² - 19x + 4', answer: '(4x-1)(3x-4)', factors: [12, -16, -3, -4], sum: -19, a: 12 },
+        { question: '12x² + 16x + 5', answer: '(6x+5)(2x+1)', factors: [12, 10, 6, 5], sum: 16, a: 12 },
+        
+        // Very Large Coefficients
+        { question: '15x² + 14x - 8', answer: '(5x-2)(3x+4)', factors: [15, -20, 6, -8], sum: 14, a: 15 },
+        { question: '15x² - 23x + 8', answer: '(5x-8)(3x-1)', factors: [15, -40, -3, -8], sum: -23, a: 15 },
+        { question: '18x² + 9x - 2', answer: '(6x-1)(3x+2)', factors: [18, -3, 6, 2], sum: 9, a: 18 },
+        { question: '18x² - 21x + 5', answer: '(6x-5)(3x-1)', factors: [18, -30, -3, -5], sum: -21, a: 18 },
+        { question: '20x² + 21x + 5', answer: '(5x+1)(4x+5)', factors: [20, 25, 4, 5], sum: 21, a: 20 },
+        { question: '20x² - 13x - 15', answer: '(5x+3)(4x-5)', factors: [20, -25, 12, -15], sum: -13, a: 20 },
+        
+        // Difference of Squares with coefficients
+        { question: '9x² - 16', answer: '(3x+4)(3x-4)', factors: [9, 12, -12, -16], sum: 0, a: 9 },
+        { question: '25x² - 4', answer: '(5x+2)(5x-2)', factors: [25, 10, -10, -4], sum: 0, a: 25 },
+        { question: '16x² - 49', answer: '(4x+7)(4x-7)', factors: [16, 28, -28, -49], sum: 0, a: 16 },
+        { question: '36x² - 25', answer: '(6x+5)(6x-5)', factors: [36, 30, -30, -25], sum: 0, a: 36 },
+        
+        // Non-factorable Trinomials (Prime Quadratics)
+        // These have discriminants that are not perfect squares
+        { question: 'x² + x + 1', answer: 'prime', factors: [], sum: 1, a: 1 },
+        { question: 'x² + x + 2', answer: 'prime', factors: [], sum: 1, a: 1 },
+        { question: 'x² + 2x + 3', answer: 'prime', factors: [], sum: 2, a: 1 },
+        { question: 'x² + 3x + 3', answer: 'prime', factors: [], sum: 3, a: 1 },
+        { question: 'x² + 4x + 5', answer: 'prime', factors: [], sum: 4, a: 1 },
+        { question: '2x² + 2x + 1', answer: 'prime', factors: [], sum: 2, a: 2 },
+        { question: '3x² + 3x + 1', answer: 'prime', factors: [], sum: 3, a: 3 },
+        { question: '5x² + 5x + 2', answer: 'prime', factors: [], sum: 5, a: 5 },
+        { question: '2x² + 4x + 3', answer: 'prime', factors: [], sum: 4, a: 2 },
+        { question: '3x² + 5x + 4', answer: 'prime', factors: [], sum: 5, a: 3 },
+        { question: '4x² + 4x + 3', answer: 'prime', factors: [], sum: 4, a: 4 },
+        { question: '6x² + 6x + 5', answer: 'prime', factors: [], sum: 6, a: 6 },
+        { question: '7x² + 7x + 3', answer: 'prime', factors: [], sum: 7, a: 7 },
+        { question: '5x² + 8x + 5', answer: 'prime', factors: [], sum: 8, a: 5 },
+        { question: '8x² + 10x + 3', answer: 'prime', factors: [], sum: 10, a: 8 },
+        { question: '7x² + 15x + 6', answer: 'prime', factors: [], sum: 15, a: 7 },
+        { question: '9x² + 9x + 4', answer: 'prime', factors: [], sum: 9, a: 9 },
+        { question: '10x² + 15x + 7', answer: 'prime', factors: [], sum: 15, a: 10 },
+        { question: '11x² + 7x + 5', answer: 'prime', factors: [], sum: 7, a: 11 },
+        { question: '12x² + 8x + 1', answer: 'prime', factors: [], sum: 8, a: 12 },
+        
+        // Larger non-factorable trinomials with larger coefficients
+        { question: '12x² - 24x + 105', answer: 'prime', factors: [], sum: -24, a: 12 },
+        { question: '8x² + 14x + 9', answer: 'prime', factors: [], sum: 14, a: 8 },
+        { question: '6x² + 19x + 10', answer: 'prime', factors: [], sum: 19, a: 6 },
+        { question: '15x² + 11x + 2', answer: 'prime', factors: [], sum: 11, a: 15 },
     ];
 
     // ========================================
@@ -191,7 +270,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function normalizeAnswer(input) {
-        return input.toLowerCase().replace(/\s+/g, '');
+        return input.toLowerCase().replace(/\s+/g, '').replace(/notfactorable/g, 'prime').replace(/cannotbefactored/g, 'prime').replace(/notfactorable/g, 'prime');
     }
 
     function parseAnswer(input) {
@@ -231,6 +310,12 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function checkAnswer(userAnswer, problem) {
+        // Handle non-factorable (prime) trinomials
+        if (problem.answer === 'prime') {
+            const normalized = normalizeAnswer(userAnswer);
+            return normalized === 'prime' || normalized === 'cannotfactor' || normalized === 'notfactorable' || normalized === 'notfactorable()';
+        }
+        
         // First try exact match
         if (normalizeAnswer(userAnswer) === normalizeAnswer(problem.answer)) {
             return true;
@@ -478,15 +563,20 @@ document.addEventListener('DOMContentLoaded', () => {
     function handleIncorrectAnswer(isInfinite = false) {
         currentStreak = 0;
         
+        // Format answer message - handle prime/non-factorable trinomials
+        const answerDisplay = currentProblem.answer === 'prime' 
+            ? 'Not factorable (prime quadratic)' 
+            : currentProblem.answer;
+        
         if (isInfinite) {
-            infiniteFeedbackElement.textContent = 'Incorrect! The answer was: ' + currentProblem.answer;
+            infiniteFeedbackElement.textContent = 'Incorrect! The answer was: ' + answerDisplay;
             infiniteFeedbackElement.className = 'feedback-message incorrect';
             infiniteQuote.textContent = getRandomQuote('incorrect');
             infiniteQuote.classList.remove('hidden');
             playFailureAnimation();
             createParticles(infiniteAnswerInput, false);
         } else {
-            feedbackElement.textContent = 'Incorrect! The answer was: ' + currentProblem.answer;
+            feedbackElement.textContent = 'Incorrect! The answer was: ' + answerDisplay;
             feedbackElement.className = 'feedback-message incorrect';
             characterQuote.textContent = getRandomQuote('incorrect');
             characterQuote.classList.remove('hidden');
